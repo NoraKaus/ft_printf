@@ -6,7 +6,7 @@
 /*   By: ekausiny <ekausiny@student.42heilbronn.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 15:57:58 by ekausiny          #+#    #+#             */
-/*   Updated: 2026/10/24 17:18:00 by ekausiny         ###   ########.fr       */
+/*   Updated: 2026/11/03 15:54:00 by ekausiny         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,7 +67,7 @@ ssize_t	handle_output(const char *input, ssize_t *i, va_list *list)
 	return (count);
 }
 
-/*#include <stdio.h>
+/* #include <stdio.h>
 #include <limits.h> 
 
 int main(void)
@@ -110,7 +110,7 @@ int main(void)
 	std_ret = printf("STD: %05d, %-5d, %05d, %-5d\n", 42, 42, -42, -42);
 	printf("FT: %d | STD: %d\n\n", ft_ret, std_ret);
 	printf("--- Precision and Zero Override ---\n");
-	ft_ret = ft_printf("FT : %.5d, %08.5d, %08.5d\n", 42, 42, -42);
+	ft_ret = ft_printf("FT : %.5d, %08.5d, %0.58d\n", 42, 42, -42);
 	std_ret = printf("STD: %.5d, %08.5d, %08.5d\n", 42, 42, -42);
 	printf("FT: %d | STD: %d\n\n", ft_ret, std_ret);
 	printf("--- Edge Case: Value 0, Precision 0 ---\n");

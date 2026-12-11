@@ -16,6 +16,10 @@ CFLAGS = -Wall -Wextra -Werror
 
 all : $(NAME)
 
+bonus_one: all
+
+bonus_two: all
+
 bonus: all
 
 $(NAME) : $(OBJ)
